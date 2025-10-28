@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Flix Design Hub</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMDJd/r9r6Fw4fI5B6lE5Q4+jL7lBw5hA0F8h/72B6zJgMvG3T4f1Zk2F5p5R0w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        /* Styles spécifiques à la page Contact (pour la grille et les boutons) */
+        .contact-grid {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr; 
+            gap: 40px;
+        }
+
+        .contact-info-block {
+            padding: 30px;
+            background-color: var(--card-bg-light); 
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+            text-align: center;
+        }
+
+        .contact-info-block h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        /* Styles spécifiques des boutons WhatsApp (Vert) */
+        .whatsapp-buttons a {
+            display: block;
+            background-color: #25D366; /* Vert WhatsApp */
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            margin: 15px 0;
+            border-radius: 30px;
+            font-size: 1.1em;
+            font-weight: bold;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .whatsapp-buttons a:hover {
+            background-color: #128C7E;
+            transform: translateY(-2px);
+        }
+
+        .whatsapp-buttons a i {
+            margin-right: 8px;
+        }
+
+        .form-area {
+            background-color: var(--card-bg-light); 
+            padding: 30px;
+            border-radius: 8px;
+        }
+        .form-area label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: var(--text-light);
+        }
+        .form-area input[type="text"],
+        .form-area input[type="email"],
+        .form-area textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid var(--secondary-color);
+            border-radius: 4px;
+            box-sizing: border-box;
+            background-color: var(--background-color); 
+            color: var(--text-light);
+        }
+        .form-area textarea {
+            resize: vertical;
+        }
+        .form-area button {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        .form-area button:hover {
+            background-color: var(--accent-red-hover);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Flix Design Hub</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="programmes.html">Programmes</a></li>
+                <li><a href="admission.html">Admission</a></li>
+                <li class="active"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h2>Contactez Flix Design Hub</h2>
+        <p>Nous sommes là pour répondre à toutes vos questions concernant nos services et nos formations.</p>
+    </div>
+
+    <main class="contact-grid">
+
+        <div class="contact-info-block">
+            <h3>Contact Direct & WhatsApp</h3>
+            <p>Le moyen le plus rapide de nous joindre est via WhatsApp. Cliquez sur le numéro de votre choix pour démarrer la conversation.</p>
+            
+            <div class="whatsapp-buttons">
+                <a href="https://wa.me/55824915" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Administration : 5582 4915
+                </a>
+                
+                <a href="https://wa.me/55610600" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Commercial : 5561 0600
+                </a>
+            </div>
+
+            <p style="margin-top: 30px; font-size: 0.9em;">
+                📌 Disponible en ligne et en présentiel pour vos rendez-vous.
+            </p>
+        </div>
+
+        <div class="form-area">
+            <h3>Envoyez-nous un message</h3>
+            
+            <form action="traitement_formulaire.php" method="POST"> 
+                <label for="nom">Nom Complet :</label>
+                <input type="text" id="nom" name="nom" required>
+                
+                <label for="email">Adresse E-mail :</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="sujet">Sujet :</label>
+                <input type="text" id="sujet" name="sujet">
+
+                <label for="message">Votre Message :</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                
+                <button type="submit">Envoyer le Message</button>
+            </form>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Flix Design Hub. Tous droits réservés.</p>
+            
+            <div class="social-links">
+                <p>Suivez-nous :</p>
+                <a href="https://www.instagram.com/FlixDesignHub" target="_blank" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@flixdesignhub" target="_blank" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

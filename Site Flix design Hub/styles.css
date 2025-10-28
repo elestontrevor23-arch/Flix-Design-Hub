@@ -1,0 +1,274 @@
+/* --- Variables de Couleur (Thème Noir & Rouge) --- */
+:root {
+    --primary-color: #CC0000;      /* Rouge Vif (Accents, Titres, CTA) */
+    --secondary-color: #003366;    /* Bleu Foncé (En-tête, bordures, éléments clés) */
+    --background-color: #121212;   /* Noir Profond pour le fond principal */
+    --card-bg-light: #1e1e1e;      /* Gris foncé pour les cartes et sections secondaires */
+    --text-light: #f0f0f0;         /* Texte clair par défaut */
+    --accent-red-hover: #ff3333;   /* Rouge plus clair au survol */
+}
+
+/* --- Styles de Base (Général) --- */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--text-light); 
+    background-color: var(--background-color); 
+}
+
+/* --- En-tête et Navigation --- */
+header {
+    background-color: var(--secondary-color); 
+    color: var(--text-light);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--text-light); 
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: rgba(204, 0, 0, 0.2); 
+}
+
+/* Style de la page active dans la navigation */
+nav ul li.active a {
+    border-bottom: 3px solid var(--primary-color); 
+    font-weight: bold;
+}
+
+/* --- SECTION PRINCIPALE (HÉROS) - Index.html --- */
+.hero-section {
+    background-image: 
+        linear-gradient(rgba(18, 18, 18, 0.7), rgba(18, 18, 18, 0.8)), 
+        url('Flix design Hub.jpg'); 
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 600px; 
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--text-light); 
+    padding: 20px;
+}
+
+.hero-section h1 {
+    font-size: 3.5em; 
+    margin-bottom: 15px;
+    color: white;
+    text-shadow: 0 0 10px rgba(204, 0, 0, 0.5); 
+}
+
+/* --- Bouton d'appel à l'action (CTA) --- */
+.cta-button {
+    background-color: var(--primary-color); 
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 50px; 
+    margin-top: 30px;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+    border: none;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(204, 0, 0, 0.4); 
+}
+
+.cta-button:hover {
+    background-color: var(--accent-red-hover); 
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(204, 0, 0, 0.6);
+}
+
+/* --- Sections Générales (A Propos) --- */
+.a-propos {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: var(--card-bg-light); 
+    color: var(--text-light);
+}
+
+.a-propos h2 {
+    color: var(--primary-color); 
+    margin-bottom: 20px;
+    font-size: 2.2em;
+    border-bottom: 1px solid var(--text-light);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* --- EN-TÊTE DE PAGE INTERNE --- */
+.page-header {
+    background-color: var(--secondary-color); /* Retrait de !important */
+    color: white; /* Retrait de !important */
+    padding: 40px 20px; /* Retrait de !important */
+    text-align: center; /* Retrait de !important */
+    border-bottom: 5px solid var(--primary-color); /* Retrait de !important */
+}
+
+
+/* ---------------------------------------------------------------------- */
+/* --- Styles des Cartes (Services et Formations) --- */
+/* ---------------------------------------------------------------------- */
+
+.services-list {
+    background-color: var(--background-color); 
+}
+
+/* Base Card Style */
+.service-card, .formation-card {
+    background-color: var(--card-bg-light); /* Retrait de !important */
+    border: 1px solid rgba(255, 255, 255, 0.15); /* Retrait de !important */
+    color: var(--text-light); /* Retrait de !important */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4); /* Retrait de !important */
+    border-radius: 10px; /* Retrait de !important */
+    /* NOUVEL AJOUT pour une transition fluide sur le survol */
+    transition: transform 0.3s, box-shadow 0.3s; 
+}
+/* Card Hover Effect */
+.service-card:hover, .formation-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 15px rgba(204, 0, 0, 0.3); /* Retrait de !important */
+}
+
+/* Card Titles */
+.service-card h3, .formation-card h3 {
+    color: var(--primary-color); /* Retrait de !important */
+    border-bottom: 2px solid var(--secondary-color); /* Retrait de !important */
+}
+
+/* Listes dans les cartes (Services) */
+.service-card ul li {
+    color: var(--text-light); /* Retrait de !important */
+}
+.service-card ul li::before {
+    content: "🔴";
+    color: var(--primary-color); /* Retrait de !important */
+}
+
+/* Listes dans les cartes (Formations - Admission) */
+.formation-card ul li {
+    background-color: var(--background-color); /* Retrait de !important */
+    color: var(--text-light); /* Retrait de !important */
+    border: 1px solid var(--secondary-color); /* Retrait de !important */
+}
+
+/* Carte spéciale Formation dans Programmes.html (Appel à l'action) */
+.service-card[style*="background-color: #300000"] {
+    background-color: #300000; /* Retrait de !important */
+    border: 2px solid var(--primary-color); /* Retrait de !important */
+}
+.service-card[style*="background-color: #300000"] a {
+    background-color: var(--secondary-color); /* Retrait de !important */
+}
+
+
+/* Section Contact Info (bas de Programmes.html) */
+.contact-info {
+    background-color: var(--card-bg-light); /* Retrait de !important */
+    border-top: 5px solid var(--primary-color); /* Retrait de !important */
+    color: var(--text-light); /* Retrait de !important */
+}
+.contact-info h2 {
+    color: var(--text-light); /* Retrait de !important */
+}
+
+
+/* ---------------------------------------------------------------------- */
+/* --- Styles pour Contact.html --- */
+/* ---------------------------------------------------------------------- */
+
+/* Formulaire de Contact et Blocs d'information */
+.form-area, .contact-info-block {
+    background-color: var(--card-bg-light); /* Retrait de !important */
+    color: var(--text-light); /* Retrait de !important */
+}
+
+.form-area label {
+    color: var(--text-light); /* Retrait de !important */
+}
+.form-area input[type="text"],
+.form-area input[type="email"],
+.form-area textarea {
+    background-color: var(--background-color); /* Retrait de !important */
+    color: var(--text-light); /* Retrait de !important */
+    border: 1px solid var(--secondary-color); /* Retrait de !important */
+}
+
+/* Boutons WhatsApp */
+.whatsapp-buttons a {
+    background-color: #25D366; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+.whatsapp-buttons a:hover {
+    background-color: #128C7E;
+}
+
+
+/* --- Pied de page (Footer) --- */
+footer {
+    background-color: var(--secondary-color);
+    color: #cccccc;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    flex-wrap: wrap; 
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+.social-links p {
+    margin: 0;
+    font-weight: bold;
+    color: white; 
+}
+
+.social-links a {
+    color: var(--text-light); 
+    font-size: 1.5em; 
+    transition: color 0.3s, transform 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--primary-color); 
+    transform: scale(1.1); 
+}
